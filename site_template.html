@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Job Tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1c2230;--muted:#667085;--line:#e3e6ee;--hi:#12a150;--hib:#e3f6ea;--mid:#d98a00;--midb:#fff3d6;--lo:#6b7280;--lob:#eceef2;--ok:#12a150;--okb:#e3f6ea;--bad:#d92d3a;--badb:#fde8ea;--acc:#4f46e5;--accb:#eceafd;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2029;--text:#e8ebf2;--muted:#9aa3b5;--line:#2c3340;--hi:#3ecf7b;--hib:#12301f;--mid:#f0b429;--midb:#33290d;--lo:#9aa3b5;--lob:#262c37;--ok:#3ecf7b;--okb:#12301f;--bad:#ff6b76;--badb:#3a1a1e;--acc:#8b86ff;--accb:#25234a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:20px 14px 40px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;border-top:4px solid var(--lo)}
+.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted)}
+.stat.a{border-top-color:var(--ok)}.stat.r{border-top-color:var(--bad)}.stat.t{border-top-color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.chip,.btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 13px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none;display:inline-block}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.spacer{flex:1}
+.job{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--lo);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.job.applied{border-left-color:var(--ok);background:linear-gradient(90deg,var(--okb),var(--card) 40%)}
+.job.rejected{border-left-color:var(--bad);background:linear-gradient(90deg,var(--badb),var(--card) 40%)}
+.job.rejected .t{text-decoration:line-through;text-decoration-color:var(--bad)}
+.top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.t{font-weight:650;font-size:16px;margin:0}
+.co{color:var(--muted);font-size:13px;margin-top:2px}
+.badge{flex:none;text-align:center;border-radius:10px;padding:4px 10px;font-weight:700;font-size:18px;line-height:1.1}
+.badge small{display:block;font-weight:500;font-size:10px;opacity:.8}
+.hi{background:var(--hib);color:var(--hi)}.mid{background:var(--midb);color:var(--mid)}.lo{background:var(--lob);color:var(--lo)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.tag{background:var(--accb);color:var(--acc);border-radius:6px;padding:2px 8px;font-size:12px}
+.new{background:var(--okb);color:var(--ok);font-weight:700}
+.chance{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.track{flex:1;max-width:160px;height:6px;border-radius:3px;background:var(--lob);overflow:hidden}
+.fill{display:block;height:100%;border-radius:3px}
+.note{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--card);color:var(--muted);font:inherit;font-size:13px;padding:7px 12px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button.on[data-s="none"]{background:var(--lob);color:var(--text);font-weight:600}
+.seg button.on[data-s="applied"]{background:var(--ok);color:#fff;font-weight:600}
+.seg button.on[data-s="rejected"]{background:var(--bad);color:#fff;font-weight:600}
+.seg button.on::before{content:"\2713  "}
+a.open{margin-left:auto;font-size:13px;color:var(--acc);text-decoration:none;font-weight:600}
+.empty{text-align:center;color:var(--muted);padding:30px}
+.foot{color:var(--muted);font-size:12px;margin-top:16px}
+#sync{display:none;margin-bottom:14px}
+#sync textarea{width:100%;height:90px;font:12px monospace;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px}
+@media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}a.open{margin-left:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>Job Tracker</h1>
+<p class="sub" id="upd"></p>
+<div class="stats" id="stats"></div>
+<div class="bar" id="bar"></div>
+<div id="sync"><textarea id="box" placeholder="Your statuses appear here. To move them to another device, copy this text there and press Import."></textarea><div class="bar" style="margin-top:8px"><button class="btn p" id="imp">Import</button><span class="sub" id="msg" style="margin:0"></span></div></div>
+<div id="list"></div>
+<p class="foot">Match % = skills 50 + role 20 + location 15 + experience 15. Chance is a rough estimate of being shortlisted, not a real probability. Statuses are saved in this browser. Confirm each posting is still open.</p>
+</main>
+<script>
+const D=__DATA__;
+const UPDATED="__UPDATED__",RUNURL="__RUNURL__",KEY="jobtracker-pages-v1";
+const S={none:"Not applied",applied:"Applied",rejected:"Rejected"};
+let st={},filter="all";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const get=id=>st[id]||"none";
+const tier=m=>m>=75?"hi":m>=65?"mid":"lo";
+const ago=iso=>{const h=(Date.now()-new Date(iso))/36e5;return h<1?"under an hour ago":h<48?Math.round(h)+"h ago":Math.round(h/24)+"d ago"};
+function render(){
+  const c={none:0,applied:0,rejected:0};D.forEach(d=>c[get(d.id)]++);
+  $("#upd").textContent="Listings refreshed "+ago(UPDATED)+" ("+new Date(UPDATED).toLocaleString()+"). They refresh automatically every 12 hours.";
+  $("#stats").innerHTML=`<div class="stat t"><b>${D.length}</b><span>Total jobs</span></div><div class="stat"><b>${c.none}</b><span>Not applied</span></div><div class="stat a"><b>${c.applied}</b><span>Applied</span></div><div class="stat r"><b>${c.rejected}</b><span>Rejected</span></div>`;
+  const chips=[["all","All"],["none","Not applied"],["applied","Applied"],["rejected","Rejected"]];
+  $("#bar").innerHTML=chips.map(([k,l])=>`<button class="chip${filter===k?" on":""}" data-f="${k}">${l}</button>`).join("")+
+    `<span class="spacer"></span><button class="btn" id="reload">Reload</button>`+(RUNURL?`<a class="btn p" href="${esc(RUNURL)}" target="_blank" rel="noopener">Refresh now</a>`:"")+`<button class="btn" id="sy">Sync</button>`;
+  const rows=D.filter(d=>filter==="all"||get(d.id)===filter);
+  $("#list").innerHTML=rows.length?rows.map(d=>{
+    const s=get(d.id),ch=d.chance,fc=ch>=30?"var(--hi)":ch>=20?"var(--mid)":"var(--lo)";
+    const isNew=(Date.now()-new Date(d.first_seen))<432e5;
+    return `<article class="job ${s}"><div class="top"><div><h2 class="t">${esc(d.title)}</h2><div class="co">${esc(d.company||"Company not shown")} · ${esc(d.location)} · ${esc(d.source)}</div></div><div class="badge ${tier(d.match)}">${d.match}%<small>match</small></div></div>`+
+    `<div class="meta">${isNew?'<span class="tag new">NEW</span>':""}${(d.matched||[]).map(m=>`<span class="tag">${esc(m)}</span>`).join("")}${d.posted?`<span class="tag">posted ${esc(ago(d.posted))}</span>`:""}</div>`+
+    `<div class="chance">Shortlist chance ~${ch}%<span class="track"><span class="fill" style="width:${Math.min(100,ch*2)}%;background:${fc}"></span></span></div>`+
+    (d.gap?`<div class="note">Watch out: ${esc(d.gap)}</div>`:"")+
+    `<div class="act"><div class="seg" data-id="${esc(d.id)}">${Object.keys(S).map(k=>`<button data-s="${k}" class="${s===k?"on":""}">${S[k]}</button>`).join("")}</div>`+
+    `<a class="open" href="${/^https:/.test(d.url)?esc(d.url):"#"}" target="_blank" rel="noopener">Open listing ↗</a></div></article>`;
+  }).join(""):`<div class="empty">No jobs in this view yet.</div>`;
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.f){filter=b.dataset.f;render();return}
+  if(b.dataset.s){st[b.parentElement.dataset.id]=b.dataset.s;save();render();return}
+  if(b.id==="reload")location.reload();
+  if(b.id==="sy"){const p=$("#sync");p.style.display=p.style.display==="block"?"none":"block";$("#box").value=JSON.stringify(st)}
+  if(b.id==="imp"){try{const o=JSON.parse($("#box").value);if(o&&typeof o==="object"){st=o;save();render();$("#msg").textContent="Imported."}}catch(x){$("#msg").textContent="That text isn’t valid."}}
+});
+render();
+</script>
+</body>
+</html>
