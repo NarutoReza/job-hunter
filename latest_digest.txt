@@ -1,0 +1,209 @@
+Job digest: 30 new matches (14 Dec 2026 11:49 UTC)
+
+=== STRONG MATCH (70%+) ===
+
+1. Web Developer - JavaScript/Node JS/React at Hemitz Media Pvt Ltd
+   Match 100% [##########] | Shortlist chance ~50%
+   Skills hit: react, node, typescript, javascript, python, express, mysql
+   India | Himalayas | 13d ago
+   https://himalayas.app/companies/hemitz-media-pvt-ltd/jobs/web-developer-javascript-node-js-react?utm_source=api
+
+2. React Native Developer at Hivex
+   Match 85% [########--] | Shortlist chance ~30%
+   Skills hit: react, typescript, react native, next.js, redux
+   Worldwide | Himalayas | 2d ago
+   https://himalayas.app/companies/hivex/jobs/react-native-developer-5428119961?utm_source=api
+
+3. MERN Stack Developer at PradeepIT Consulting Services Pvt Ltd
+   Match 85% [########--] | Shortlist chance ~24%
+   Skills hit: react, node, javascript, python, express, mongodb, postgresql
+   Watch out: asks 6+ years of experience
+   India | Himalayas | 13d ago
+   https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/mern-stack-developer?utm_source=api
+
+4. Frontend TypeScript Engineer at Alignerr
+   Match 85% [########--] | Shortlist chance ~42%
+   Skills hit: react, node, typescript, next.js
+   Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States | Himalayas | 10d ago
+   https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api
+
+5. TypeScript Engineer at SME Careers
+   Match 85% [########--] | Shortlist chance ~42%
+   Skills hit: react, node, typescript, express, git
+   Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam | Himalayas | 10d ago
+   https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api
+
+6. Binance Accelerator Program - Applied AI Application Engineer at Binance
+   Match 83% [########--] | Shortlist chance ~33%
+   Skills hit: python, llm, openai, langchain, agents, automation, git
+   APAC | Jobicy | 8h ago
+   https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer
+
+7. Front End Software Engineer, Consumer Engineering at Reddit
+   Match 82% [########--] | Shortlist chance ~29%
+   Skills hit: react, typescript, javascript, next.js, graphql
+   Anywhere in the World | WeWorkRemotely | 9d ago
+   https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+
+8. Frontend Engineer at micro1
+   Match 81% [########--] | Shortlist chance ~28%
+   Skills hit: react, typescript, javascript, html, css
+   Worldwide | Himalayas | 2d ago
+   https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api
+
+9. Frontend Engineer - AI Coding Expert at Mercor
+   Match 81% [########--] | Shortlist chance ~40%
+   Skills hit: react, typescript, javascript, agents
+   Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | Himalayas | 12d ago
+   https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert?utm_source=api
+
+10. Software Engineer - AI Tooling Infrastructure at Supabase
+   Match 78% [########--] | Shortlist chance ~27%
+   Skills hit: node, typescript, postgres, postgresql, llm, agents, docker
+   Watch out: asks 5+ years of experience
+   Anywhere | Jobicy | 3h ago
+   https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure
+
+11. UI React Developer at PradeepIT Consulting Services Pvt Ltd
+   Match 77% [########--] | Shortlist chance ~38%
+   Skills hit: react, node, typescript, redux, html, css, git
+   Watch out: asks 5+ years of experience
+   India | Himalayas | 13d ago
+   https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-react-developer?utm_source=api
+
+12. Software Engineer - AI Experiences at Mercury
+   Match 74% [#######---] | Shortlist chance ~30%
+   Skills hit: react, typescript, redux, llm
+   Anywhere in the World | WeWorkRemotely | 5d ago
+   https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+13. React Native Engineer at BigBinary
+   Match 72% [#######---] | Shortlist chance ~41%
+   Skills hit: react, node, react native, git
+   India | Himalayas | 3d ago
+   https://himalayas.app/companies/bigbinary/jobs/react-native-engineer?utm_source=api
+
+14. Full Stack Developer at Vaero
+   Match 71% [#######---] | Shortlist chance ~41%
+   Skills hit: react, javascript, html, css
+   Afghanistan, Argentina, Bangladesh, Belize, Bhutan, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Guatemala, Guyana, Honduras, India, Iran, Maldives, Nepal, Nicaragua, Pakistan, Panama, Paraguay, Peru, Sri Lanka, Suriname, Uruguay, Venezuela | Himalayas | 12d ago
+   https://himalayas.app/companies/vaero/jobs/full-stack-developer?utm_source=api
+
+
+=== GOOD MATCH (55-69%) ===
+
+15. React Native Engineer at SME Careers
+   Match 69% [#######---] | Shortlist chance ~40%
+   Skills hit: react, typescript, react native
+   Germany, India, United States | Himalayas | 11d ago
+   https://himalayas.app/companies/sme-careers/jobs/react-native-engineer?utm_source=api
+
+16. Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK at GitLab
+   Match 64% [######----] | Shortlist chance ~26%
+   Skills hit: node, typescript
+   Anywhere in the World | WeWorkRemotely | 2d ago
+   https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+17. Software Engineer - Product at Mercury
+   Match 64% [######----] | Shortlist chance ~26%
+   Skills hit: react, typescript, redux
+   Anywhere in the World | WeWorkRemotely | 4d ago
+   https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+18. Software Engineer - Turso at Supabase
+   Match 59% [######----] | Shortlist chance ~21%
+   Skills hit: postgres, llm, agents, aws
+   Anywhere | Jobicy | 3h ago
+   https://jobicy.com/jobs/168883-software-engineer-turso
+
+19. Intermediate Backend Engineer, Abuse Engineering at GitLab
+   Match 58% [######----] | Shortlist chance ~20%
+   Skills hit: python, postgresql
+   Anywhere in the World | WeWorkRemotely | 17h ago
+   https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+20. Backend Engineer (Go), Primitives: Workflow Engine at GitLab
+   Match 58% [######----] | Shortlist chance ~20%
+   Skills hit: postgresql, agents, docker
+   Anywhere in the World | WeWorkRemotely | 12d ago
+   https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+21. React JS (UI Developer) | Remote | 4 to 9 years (B2 or B1 level) at PradeepIT Consulting Services Pvt Ltd
+   Match 57% [######----] | Shortlist chance ~28%
+   Skills hit: react, html, css
+   India | Himalayas | 13d ago
+   https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-js-ui-developer-remote-4-to-9-years-b2-or-b1-level?utm_source=api
+
+22. React Developer at PradeepIT Consulting Services Pvt Ltd
+   Match 56% [######----] | Shortlist chance ~16%
+   Skills hit: react, javascript, redux
+   Watch out: asks 6+ years of experience
+   India | Himalayas | 13d ago
+   https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer?utm_source=api
+
+23. Intermediate Backend Engineer, Pipeline Authoring at GitLab
+   Match 55% [######----] | Shortlist chance ~19%
+   Skills hit: postgresql, graphql
+   Anywhere in the World | WeWorkRemotely | 17h ago
+   https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+24. Intermediate Backend Engineer at GitLab
+   Match 55% [######----] | Shortlist chance ~19%
+   Skills hit: postgresql, docker
+   Anywhere in the World | WeWorkRemotely | 41h ago
+   https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+25. BackendEngineer, Source Code: Repository Services (Ruby) at GitLab
+   Match 55% [######----] | Shortlist chance ~19%
+   Skills hit: agents, graphql, git
+   Anywhere in the World | WeWorkRemotely | 9d ago
+   https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+26. Backend Engineer, Source Code: Repository Services (Ruby) at GitLab
+   Match 55% [######----] | Shortlist chance ~19%
+   Skills hit: postgresql, docker
+   Anywhere in the World | WeWorkRemotely | 9d ago
+   https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+
+=== STRETCH (below 55%) ===
+
+27. Backend Engineer - AI Coding Agent at Mercor
+   Match 54% [#####-----] | Shortlist chance ~27%
+   Skills hit: agents
+   Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | Himalayas | 12d ago
+   https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent-2832690889?utm_source=api
+
+28. Backend Engineer - AI Coding Agent at Mercor
+   Match 54% [#####-----] | Shortlist chance ~27%
+   Skills hit: agents
+   Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam | Himalayas | 13d ago
+   https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api
+
+29. React Native Developer at PradeepIT Consulting Services Pvt Ltd
+   Match 50% [#####-----] | Shortlist chance ~14%
+   Skills hit: react, react native
+   Watch out: asks 6+ years of experience
+   Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Antarctica, Armenia, Australia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Bouvet Island, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Central African Republic, Chad, China, Christmas Island, Cocos (Keeling) Islands, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guam, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uzbekistan, Vanuatu, Vietnam, Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands | Himalayas | 13d ago
+   https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-native-developer?utm_source=api
+
+30. Python Developer at Wynploy
+   Match 47% [#####-----] | Shortlist chance ~24%
+   Skills hit: python, docker, aws, git
+   Watch out: asks 5+ years of experience
+   India | Himalayas | 2d ago
+   https://himalayas.app/companies/wynploy/jobs/python-developer?utm_source=api
+
+Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
+Chance is a rough heuristic of getting shortlisted, not a real probability.
+
+Quick searches on sites that block scraping (last 24h):
+- full stack developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs?k=full+stack+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=full+stack+developer | Google Jobs: https://www.google.com/search?q=full+stack+developer+remote+jobs&ibp=htl;jobs
+- full stack engineer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+engineer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=full+stack+engineer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+engineer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/full-stack-engineer-jobs?k=full+stack+engineer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=full+stack+engineer | Google Jobs: https://www.google.com/search?q=full+stack+engineer+remote+jobs&ibp=htl;jobs
+- frontend developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=frontend+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=frontend+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=frontend+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/frontend-developer-jobs?k=frontend+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=frontend+developer | Google Jobs: https://www.google.com/search?q=frontend+developer+remote+jobs&ibp=htl;jobs
+- frontend engineer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=frontend+engineer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=frontend+engineer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=frontend+engineer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/frontend-engineer-jobs?k=frontend+engineer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=frontend+engineer | Google Jobs: https://www.google.com/search?q=frontend+engineer+remote+jobs&ibp=htl;jobs
+- backend developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=backend+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=backend+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=backend+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/backend-developer-jobs?k=backend+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=backend+developer | Google Jobs: https://www.google.com/search?q=backend+developer+remote+jobs&ibp=htl;jobs
+- backend engineer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=backend+engineer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=backend+engineer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=backend+engineer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/backend-engineer-jobs?k=backend+engineer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=backend+engineer | Google Jobs: https://www.google.com/search?q=backend+engineer+remote+jobs&ibp=htl;jobs
+- react.js developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=react.js+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=react.js+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=react.js+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/react.js-developer-jobs?k=react.js+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=react.js+developer | Google Jobs: https://www.google.com/search?q=react.js+developer+remote+jobs&ibp=htl;jobs
+- node.js developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=node.js+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=node.js+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=node.js+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/node.js-developer-jobs?k=node.js+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=node.js+developer | Google Jobs: https://www.google.com/search?q=node.js+developer+remote+jobs&ibp=htl;jobs
+- mern stack developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=mern+stack+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=mern+stack+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=mern+stack+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/mern-stack-developer-jobs?k=mern+stack+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=mern+stack+developer | Google Jobs: https://www.google.com/search?q=mern+stack+developer+remote+jobs&ibp=htl;jobs
