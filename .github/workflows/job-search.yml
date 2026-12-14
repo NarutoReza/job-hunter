@@ -5,6 +5,9 @@ on:
     # 01:30 and 13:30 UTC = 07:00 and 19:00 IST, i.e. every 12 hours
     - cron: "30 1,13 * * *"
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [job_hunter.py, config.json, site_template.html, requirements.txt]
 
 permissions:
   contents: write
