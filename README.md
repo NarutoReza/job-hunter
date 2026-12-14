@@ -51,3 +51,11 @@ Every run also rebuilds `docs/index.html`: a colour-coded tracker with **Not app
 5. **Saving:** every tick is saved in your browser straight away and survives each refresh, because statuses are tied to the job, not its position. To move statuses to another device press **Sync**, copy the text, and Import it there.
 
 Note: GitHub Pages is free only for public repositories (private ones need a paid plan). A public repo shows the job list publicly, but your statuses never leave your browser. Jobs that stop appearing in the feeds drop off the page after 7 days (`site_keep_days` in `config.json`).
+
+## India on-site / hybrid jobs and recruiter contacts
+
+- **Work mode:** every job is tagged Remote, Hybrid or On-site. Hybrid and on-site jobs are kept only when the office is in India (`india_terms` in `config.json`). Edit `work_modes` to drop a mode.
+- **On-site coverage needs Adzuna** (free): create an account at developer.adzuna.com, then add repo secrets `ADZUNA_APP_ID` and `ADZUNA_APP_KEY`. Without them only the remote boards run. Each digest also ends with per-city search links (Kolkata, Bengaluru, Hyderabad, Pune and more) for LinkedIn, Indeed and Naukri.
+- **Recruiter email:** shown only when the posting itself publishes a contact address. Otherwise the card links to a LinkedIn and a Google search for that company's recruiters. Emails are not guessed.
+- **Relocation:** on-site or hybrid jobs outside your home region are flagged "relocation needed" (`home_cities`).
+- The tracker page has filters for Remote, Hybrid, On-site and "Has recruiter email".

@@ -52,6 +52,8 @@ a.open{margin-left:auto;font-size:13px;color:var(--acc);text-decoration:none;fon
 #sync{display:none;margin-bottom:14px}
 #sync textarea{width:100%;height:90px;font:12px monospace;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px}
 @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}a.open{margin-left:0}}
+.tag.mode{background:var(--lob);color:var(--text);font-weight:600}
+.note a{color:var(--acc)}
 </style>
 </head>
 <body>
@@ -62,13 +64,14 @@ a.open{margin-left:auto;font-size:13px;color:var(--acc);text-decoration:none;fon
 <div class="bar" id="bar"></div>
 <div id="sync"><textarea id="box" placeholder="Your statuses appear here. To move them to another device, copy this text there and press Import."></textarea><div class="bar" style="margin-top:8px"><button class="btn p" id="imp">Import</button><span class="sub" id="msg" style="margin:0"></span></div></div>
 <div id="list"></div>
-<p class="foot">Match % = skills 50 + role 20 + location 15 + experience 15. Chance is a rough estimate of being shortlisted, not a real probability. Statuses are saved in this browser. Confirm each posting is still open.</p>
+<p class="foot">Match % = skills 50 + role 20 + location 15 + experience 15. Chance is a rough estimate of being shortlisted, not a real probability. Recruiter emails are only ones the employer published in the posting; when none is listed, use the LinkedIn/Google links to find the hiring team. Statuses are saved in this browser. Confirm each posting is still open.</p>
 </main>
 <script>
 const D=__DATA__;
 const UPDATED="__UPDATED__",RUNURL="__RUNURL__",KEY="jobtracker-pages-v1";
 const S={none:"Not applied",applied:"Applied",rejected:"Rejected"};
-let st={},filter="all";
+let st={},filter="all",modeF="all",onlyEmail=false;
+const MODE={remote:"Remote",hybrid:"Hybrid",onsite:"On-site"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
@@ -80,17 +83,21 @@ function render(){
   const c={none:0,applied:0,rejected:0};D.forEach(d=>c[get(d.id)]++);
   $("#upd").textContent="Listings refreshed "+ago(UPDATED)+" ("+new Date(UPDATED).toLocaleString()+"). They refresh automatically every 12 hours.";
   $("#stats").innerHTML=`<div class="stat t"><b>${D.length}</b><span>Total jobs</span></div><div class="stat"><b>${c.none}</b><span>Not applied</span></div><div class="stat a"><b>${c.applied}</b><span>Applied</span></div><div class="stat r"><b>${c.rejected}</b><span>Rejected</span></div>`;
+  const modeChips=[["all","Any mode"],["remote","Remote"],["hybrid","Hybrid"],["onsite","On-site"]].map(([k,l])=>`<button class="chip${modeF===k?" on":""}" data-m="${k}">${l}</button>`).join("")+`<button class="chip${onlyEmail?" on":""}" data-e="1">Has recruiter email</button>`;
   const chips=[["all","All"],["none","Not applied"],["applied","Applied"],["rejected","Rejected"]];
   $("#bar").innerHTML=chips.map(([k,l])=>`<button class="chip${filter===k?" on":""}" data-f="${k}">${l}</button>`).join("")+
-    `<span class="spacer"></span><button class="btn" id="reload">Reload</button>`+(RUNURL?`<a class="btn p" href="${esc(RUNURL)}" target="_blank" rel="noopener">Refresh now</a>`:"")+`<button class="btn" id="sy">Sync</button>`;
-  const rows=D.filter(d=>filter==="all"||get(d.id)===filter);
+    `${modeChips}<span class="spacer"></span><button class="btn" id="reload">Reload</button>`+(RUNURL?`<a class="btn p" href="${esc(RUNURL)}" target="_blank" rel="noopener">Refresh now</a>`:"")+`<button class="btn" id="sy">Sync</button>`;
+  const rows=D.filter(d=>(filter==="all"||get(d.id)===filter)&&(modeF==="all"||(d.mode||"remote")===modeF)&&(!onlyEmail||(d.emails||[]).length));
   $("#list").innerHTML=rows.length?rows.map(d=>{
     const s=get(d.id),ch=d.chance,fc=ch>=30?"var(--hi)":ch>=20?"var(--mid)":"var(--lo)";
     const isNew=(Date.now()-new Date(d.first_seen))<432e5;
+    const em=(d.emails||[]).filter(e=>/^[^\s@<>"']+@[^\s@<>"']+$/.test(e)),ct=d.contact||{};
+    const cHtml=(em.length?`<div class="note">Recruiter email: ${em.map(e=>`<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(", ")}</div>`:"")+
+      ((/^https:/.test(ct.linkedin||""))?`<div class="note">Find the recruiter: <a href="${esc(ct.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="${esc(ct.google)}" target="_blank" rel="noopener">Google ↗</a></div>`:"");
     return `<article class="job ${s}"><div class="top"><div><h2 class="t">${esc(d.title)}</h2><div class="co">${esc(d.company||"Company not shown")} · ${esc(d.location)} · ${esc(d.source)}</div></div><div class="badge ${tier(d.match)}">${d.match}%<small>match</small></div></div>`+
-    `<div class="meta">${isNew?'<span class="tag new">NEW</span>':""}${(d.matched||[]).map(m=>`<span class="tag">${esc(m)}</span>`).join("")}${d.posted?`<span class="tag">posted ${esc(ago(d.posted))}</span>`:""}</div>`+
+    `<div class="meta"><span class="tag mode">${MODE[d.mode]||"Remote"}</span>${isNew?'<span class="tag new">NEW</span>':""}${(d.matched||[]).map(m=>`<span class="tag">${esc(m)}</span>`).join("")}${d.posted?`<span class="tag">posted ${esc(ago(d.posted))}</span>`:""}</div>`+
     `<div class="chance">Shortlist chance ~${ch}%<span class="track"><span class="fill" style="width:${Math.min(100,ch*2)}%;background:${fc}"></span></span></div>`+
-    (d.gap?`<div class="note">Watch out: ${esc(d.gap)}</div>`:"")+
+    cHtml+(d.gap?`<div class="note">Watch out: ${esc(d.gap)}</div>`:"")+
     `<div class="act"><div class="seg" data-id="${esc(d.id)}">${Object.keys(S).map(k=>`<button data-s="${k}" class="${s===k?"on":""}">${S[k]}</button>`).join("")}</div>`+
     `<a class="open" href="${/^https:/.test(d.url)?esc(d.url):"#"}" target="_blank" rel="noopener">Open listing ↗</a></div></article>`;
   }).join(""):`<div class="empty">No jobs in this view yet.</div>`;
@@ -98,6 +105,8 @@ function render(){
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.dataset.f){filter=b.dataset.f;render();return}
+  if(b.dataset.m){modeF=b.dataset.m;render();return}
+  if(b.dataset.e){onlyEmail=!onlyEmail;render();return}
   if(b.dataset.s){st[b.parentElement.dataset.id]=b.dataset.s;save();render();return}
   if(b.id==="reload")location.reload();
   if(b.id==="sy"){const p=$("#sync");p.style.display=p.style.display==="block"?"none":"block";$("#box").value=JSON.stringify(st)}

@@ -206,5 +206,56 @@
     "postgres",
     "ai",
     "llm"
+  ],
+  "work_modes": [
+    "remote",
+    "hybrid",
+    "onsite"
+  ],
+  "home_cities": [
+    "kolkata",
+    "west bengal",
+    "malda",
+    "siliguri"
+  ],
+  "adzuna_queries": [
+    "full stack developer",
+    "react developer",
+    "node.js developer",
+    "backend developer",
+    "frontend developer",
+    "mern stack developer"
+  ],
+  "adzuna_where": [
+    "",
+    "Kolkata",
+    "Bengaluru",
+    "Hyderabad",
+    "Pune",
+    "Gurugram"
+  ],
+  "link_cities": [
+    "Kolkata",
+    "Bengaluru",
+    "Hyderabad",
+    "Pune",
+    "Gurugram",
+    "Noida",
+    "Chennai",
+    "Mumbai"
+  ],
+  "junk_email_parts": [
+    "example.",
+    "noreply",
+    "no-reply",
+    "donotreply",
+    "sentry",
+    "wixpress",
+    "yourcompany",
+    "your.email",
+    "email@",
+    "name@",
+    "user@",
+    "test@"
   ]
 }

@@ -58,15 +58,63 @@ def get(url, **params):
     return r
 
 
-def job(title, company, location, url, source, posted, text):
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+
+
+def find_emails(raw):
+    """Contact emails the employer itself published in the posting (hr@, careers@...)."""
+    t = html.unescape(raw or "")
+    t = re.sub(r"\s*[\[(]\s*at\s*[\])]\s*", "@", t, flags=re.I)
+    t = re.sub(r"\s*[\[(]\s*dot\s*[\])]\s*", ".", t, flags=re.I)
+    out = []
+    for m in EMAIL_RE.findall(t):
+        e = m.lower().strip(".")
+        if any(b in e for b in CFG.get("junk_email_parts", [])) or e.endswith((".png", ".jpg", ".gif", ".svg", ".webp")):
+            continue
+        if e not in out:
+            out.append(e)
+    return out[:3]
+
+
+def detect_mode(loc, title, text, default):
+    lt = f"{loc} {title}".lower()
+    if re.search(r"\bhybrid\b", lt):
+        return "hybrid"
+    if re.search(r"\b(remote|work from home|wfh|work-from-home|anywhere|worldwide)\b", lt):
+        return "remote"
+    head = (text or "")[:1500].lower()
+    if re.search(r"\bhybrid\b", head):
+        return "hybrid"
+    if re.search(r"\b(on-?site|in.office|work from office|wfo|office.based)\b", head):
+        return "onsite"
+    if re.search(r"\b(fully remote|100% remote|remote.first|remote position|remote role|work from home)\b", head):
+        return "remote"
+    return default
+
+
+def contact_links(company):
+    if not company or company.lower().startswith("company not"):
+        return {}
+    g = '"' + company + '" recruiter OR "talent acquisition" email India'
     return {
-        "title": clean(title),
+        "linkedin": "https://www.linkedin.com/search/results/people/?keywords=" + quote_plus(company + " recruiter"),
+        "google": "https://www.google.com/search?q=" + quote_plus(g),
+    }
+
+
+def job(title, company, location, url, source, posted, text, default_mode="remote"):
+    loc = clean(location if isinstance(location, str) else ", ".join(location or []))
+    ttl = clean(title)
+    return {
+        "title": ttl,
         "company": clean(company),
-        "location": clean(location if isinstance(location, str) else ", ".join(location or [])),
+        "location": loc,
         "url": url,
         "source": source,
         "posted": parse_date(posted),
         "text": clean(text)[:6000],
+        "emails": find_emails(text),
+        "mode": detect_mode(loc, ttl, clean(text), default_mode),
     }
 
 
@@ -160,6 +208,33 @@ def fetch_wwr():
     return out
 
 
+def fetch_adzuna():
+    """Adzuna India: covers on-site and hybrid jobs. Needs free ADZUNA_APP_ID / ADZUNA_APP_KEY."""
+    aid, key = os.getenv("ADZUNA_APP_ID"), os.getenv("ADZUNA_APP_KEY")
+    if not (aid and key):
+        print("  adzuna: skipped (ADZUNA_APP_ID / ADZUNA_APP_KEY not set)")
+        return []
+    out = []
+    for q in CFG.get("adzuna_queries", []):
+        for where in CFG.get("adzuna_where", [""]):
+            params = {"app_id": aid, "app_key": key, "what": q, "results_per_page": 50,
+                      "max_days_old": CFG["max_age_days"], "sort_by": "date", "content-type": "application/json"}
+            if where:
+                params["where"] = where
+            try:
+                data = get("https://api.adzuna.com/v1/api/jobs/in/search/1", **params).json()
+            except Exception as e:
+                print(f"  adzuna[{q}/{where}] failed: {e}", file=sys.stderr)
+                continue
+            for j in data.get("results", []):
+                out.append(job(j.get("title"), (j.get("company") or {}).get("display_name"),
+                               (j.get("location") or {}).get("display_name") or "India",
+                               j.get("redirect_url"), "Adzuna", j.get("created"), j.get("description"),
+                               default_mode="onsite"))
+            time.sleep(0.5)
+    return out
+
+
 SOURCES = {
     "remotive": fetch_remotive,
     "remoteok": fetch_remoteok,
@@ -167,12 +242,18 @@ SOURCES = {
     "himalayas": fetch_himalayas,
     "arbeitnow": fetch_arbeitnow,
     "wwr": fetch_wwr,
+    "adzuna": fetch_adzuna,
 }
 
 
 # ---------- filtering and scoring ----------
-def location_ok(loc):
+def location_ok(loc, mode="remote"):
+    if mode not in CFG.get("work_modes", ["remote", "hybrid", "onsite"]):
+        return False
     loc = (loc or "").lower()
+    if mode in ("hybrid", "onsite"):
+        # an office job only counts when the office is in India
+        return any(re.search(rf"\b{re.escape(t)}\b", loc) for t in CFG["india_terms"])
     if any(re.search(rf"\b{re.escape(t)}\b", loc) for t in CFG["india_terms"]):
         return True
     if any(re.search(rf"\b{re.escape(t)}\b", loc) for t in CFG["worldwide_terms"]):
@@ -239,6 +320,10 @@ def score(j):
         if d > 2:
             gap = f"asks {req}+ years of experience"
 
+    if j.get("mode") in ("hybrid", "onsite") and not has_term(loc, CFG.get("home_cities", [])):
+        note = f"{j['mode']} in {j['location'] or 'India'}, relocation needed"
+        gap = f"{gap}; {note}" if gap else note
+
     pct = round(skills_pts + role_pts + loc_pts + exp_pts)
 
     chance = pct / 100 * 0.5
@@ -271,6 +356,22 @@ def search_links():
             ("Google Jobs", f"https://www.google.com/search?q={e}+remote+jobs&ibp=htl;jobs"),
         ]))
     return links
+
+
+MODE_LABEL = {"remote": "Remote", "hybrid": "Hybrid", "onsite": "On-site"}
+
+
+def city_links():
+    out = []
+    q = quote_plus(CFG["link_queries"][0])
+    for city in CFG.get("link_cities", []):
+        c = quote_plus(city)
+        out.append((city, [
+            ("LinkedIn", f"https://www.linkedin.com/jobs/search/?keywords={q}&location={c}&f_TPR=r86400"),
+            ("Indeed", f"https://in.indeed.com/jobs?q={q}&l={c}&fromage=1"),
+            ("Naukri", f"https://www.naukri.com/{CFG['link_queries'][0].replace(' ', '-')}-jobs-in-{city.lower().replace(' ', '-')}"),
+        ]))
+    return out
 
 
 def bar(p):
@@ -306,7 +407,13 @@ def build_digest(jobs):
             lines.append(f"   Skills hit: {', '.join(info['matched'])}")
         if info["gap"]:
             lines.append(f"   Watch out: {info['gap']}")
-        lines.append(f"   {j['location'] or 'Remote'} | {j['source']}{age}")
+        lines.append(f"   {MODE_LABEL.get(j['mode'], 'Remote')} | {j['location'] or 'Remote'} | {j['source']}{age}")
+        if j["emails"]:
+            lines.append(f"   Recruiter email: {', '.join(j['emails'])}")
+        else:
+            cl = contact_links(j["company"])
+            if cl:
+                lines.append(f"   Find recruiter: {cl['linkedin']}")
         lines.append(f"   {j['url']}")
         lines.append("")
     lines.append("Match % = skills 50 + role fit 20 + location 15 + experience fit 15.")
@@ -314,6 +421,9 @@ def build_digest(jobs):
     lines += ["", "Quick searches on sites that block scraping (last 24h):"]
     for q, items in search_links():
         lines.append(f"- {q}: " + " | ".join(f"{n_}: {u}" for n_, u in items))
+    lines += ["", "India on-site / hybrid searches by city (last 24h):"]
+    for city, items in city_links():
+        lines.append(f"- {city}: " + " | ".join(f"{n_}: {u}" for n_, u in items))
     return "\n".join(lines)
 
 
@@ -364,7 +474,8 @@ def update_site(matches):
             "url": j["url"], "source": j["source"],
             "posted": j["posted"].isoformat() if j["posted"] else None,
             "match": s, "chance": j["info"]["chance"], "matched": j["info"]["matched"],
-            "gap": j["info"]["gap"], "first_seen": old.get("first_seen", NOW.isoformat()),
+            "gap": j["info"]["gap"], "mode": j["mode"], "emails": j["emails"],
+            "contact": contact_links(j["company"]), "first_seen": old.get("first_seen", NOW.isoformat()),
             "last_seen": NOW.isoformat(),
         }
     keep = NOW - timedelta(days=CFG.get("site_keep_days", 7))
@@ -398,7 +509,7 @@ def main():
         for j in items:
             if not j["url"] or (j["posted"] and j["posted"] < cutoff):
                 continue
-            if not location_ok(j["location"]):
+            if not location_ok(j["location"], j["mode"]):
                 continue
             s, info = score(j)
             if s < CFG["min_match"]:
