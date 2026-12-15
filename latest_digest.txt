@@ -1,18 +1,13 @@
-Job digest: 2 new matches (14 Dec 2026 11:53 UTC)
+Job digest: 1 new matches (15 Dec 2026 10:55 UTC)
 
 === STRETCH (below 55%) ===
 
-1. Full Stack Developer at Pontoonglobal
-   Match 45% [####------] | Shortlist chance ~11%
-   Skills hit: react
-   Watch out: asks 8+ years of experience
-   India | Himalayas | 7d ago
-   https://himalayas.app/companies/pontoonglobal/jobs/full-stack-developer?utm_source=api
-
-2. Full-Stack Software Engineer, Signals at Reddit
-   Match 45% [####------] | Shortlist chance ~16%
-   Anywhere in the World | WeWorkRemotely | 11d ago
-   https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+1. AI Trainer (ML Engineering) at micro1
+   Match 53% [#####-----] | Shortlist chance ~19%
+   Skills hit: python
+   Remote | Worldwide | Himalayas | 21h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=micro1+recruiter
+   https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
@@ -27,3 +22,13 @@ Quick searches on sites that block scraping (last 24h):
 - react.js developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=react.js+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=react.js+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=react.js+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/react.js-developer-jobs?k=react.js+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=react.js+developer | Google Jobs: https://www.google.com/search?q=react.js+developer+remote+jobs&ibp=htl;jobs
 - node.js developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=node.js+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=node.js+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=node.js+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/node.js-developer-jobs?k=node.js+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=node.js+developer | Google Jobs: https://www.google.com/search?q=node.js+developer+remote+jobs&ibp=htl;jobs
 - mern stack developer: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=mern+stack+developer&location=India&f_TPR=r86400 | LinkedIn Remote: https://www.linkedin.com/jobs/search/?keywords=mern+stack+developer&f_WT=2&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=mern+stack+developer&l=Remote&fromage=1 | Naukri: https://www.naukri.com/mern-stack-developer-jobs?k=mern+stack+developer&jobAge=1 | Wellfound: https://wellfound.com/jobs?q=mern+stack+developer | Google Jobs: https://www.google.com/search?q=mern+stack+developer+remote+jobs&ibp=htl;jobs
+
+India on-site / hybrid searches by city (last 24h):
+- Kolkata: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Kolkata&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Kolkata&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-kolkata
+- Bengaluru: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Bengaluru&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Bengaluru&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-bengaluru
+- Hyderabad: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Hyderabad&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Hyderabad&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-hyderabad
+- Pune: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Pune&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Pune&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-pune
+- Gurugram: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Gurugram&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Gurugram&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-gurugram
+- Noida: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Noida&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Noida&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-noida
+- Chennai: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Chennai&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Chennai&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-chennai
+- Mumbai: LinkedIn: https://www.linkedin.com/jobs/search/?keywords=full+stack+developer&location=Mumbai&f_TPR=r86400 | Indeed: https://in.indeed.com/jobs?q=full+stack+developer&l=Mumbai&fromage=1 | Naukri: https://www.naukri.com/full-stack-developer-jobs-in-mumbai
