@@ -28,6 +28,35 @@
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-14T12:29:31.798462+00:00"
 },
+"c2685581a508cc0f": {
+"id": "c2685581a508cc0f",
+"title": "Front End Engineer",
+"company": "Omnistrate",
+"location": "India",
+"url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-15T13:12:43+00:00",
+"match": 87,
+"chance": 44,
+"matched": [
+"react",
+"javascript",
+"next.js",
+"redux",
+"aws",
+"html",
+"css"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Omnistrate+recruiter",
+"google": "https://www.google.com/search?q=%22Omnistrate%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
+},
 "513f4075e6b1330d": {
 "id": "513f4075e6b1330d",
 "title": "Frontend TypeScript Engineer",
@@ -52,7 +81,7 @@
 "google": "https://www.google.com/search?q=%22Alignerr%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "8684b735b5e702e4": {
 "id": "8684b735b5e702e4",
@@ -108,7 +137,36 @@
 "google": "https://www.google.com/search?q=%22Hivex%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
+},
+"22cd282cda0cb2fb": {
+"id": "22cd282cda0cb2fb",
+"title": "React Native Developer",
+"company": "Marktine Technology Solutions Pvt Ltd",
+"location": "India",
+"url": "https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/react-native-developer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-15T19:30:55+00:00",
+"match": 85,
+"chance": 42,
+"matched": [
+"react",
+"typescript",
+"javascript",
+"react native",
+"redux",
+"html",
+"css"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Marktine+Technology+Solutions+Pvt+Ltd+recruiter",
+"google": "https://www.google.com/search?q=%22Marktine+Technology+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "b2ffb11bc8c6767b": {
 "id": "b2ffb11bc8c6767b",
@@ -135,7 +193,7 @@
 "google": "https://www.google.com/search?q=%22SME+Careers%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "5c80e23d288d47f5": {
 "id": "5c80e23d288d47f5",
@@ -191,7 +249,7 @@
 "google": "https://www.google.com/search?q=%22Reddit%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "18223bdd3f57b492": {
 "id": "18223bdd3f57b492",
@@ -218,7 +276,7 @@
 "google": "https://www.google.com/search?q=%22micro1%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "fe76892dd0109744": {
 "id": "fe76892dd0109744",
@@ -245,6 +303,34 @@
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-15T10:55:10.241467+00:00"
+},
+"42363634c3cdcfef": {
+"id": "42363634c3cdcfef",
+"title": "Node.js Developer",
+"company": "Quest Global Technologies",
+"location": "India",
+"url": "https://himalayas.app/companies/quest-global-technologies/jobs/node-js-developer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-10T16:42:29+00:00",
+"match": 79,
+"chance": 40,
+"matched": [
+"node",
+"javascript",
+"mongodb",
+"html",
+"css",
+"git"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Quest+Global+Technologies+recruiter",
+"google": "https://www.google.com/search?q=%22Quest+Global+Technologies%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "66e61b5a3e1d9498": {
 "id": "66e61b5a3e1d9498",
@@ -273,7 +359,7 @@
 "google": "https://www.google.com/search?q=%22Supabase%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "738827d64de62676": {
 "id": "738827d64de62676",
@@ -328,7 +414,7 @@
 "google": "https://www.google.com/search?q=%22Mercury%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "750fc0dc87e8c410": {
 "id": "750fc0dc87e8c410",
@@ -354,7 +440,7 @@
 "google": "https://www.google.com/search?q=%22BigBinary%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "1c2431c67bf18a6e": {
 "id": "1c2431c67bf18a6e",
@@ -405,7 +491,7 @@
 "google": "https://www.google.com/search?q=%22SME+Careers%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "69dfe2498af5f8e2": {
 "id": "69dfe2498af5f8e2",
@@ -429,7 +515,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "609fdff2eb032ee1": {
 "id": "609fdff2eb032ee1",
@@ -454,7 +540,7 @@
 "google": "https://www.google.com/search?q=%22Mercury%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "b682bfe50076b0a5": {
 "id": "b682bfe50076b0a5",
@@ -529,7 +615,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "503b9388135fade7": {
 "id": "503b9388135fade7",
@@ -581,6 +667,30 @@
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-14T12:29:31.798462+00:00"
 },
+"2a8748c6bf116fc5": {
+"id": "2a8748c6bf116fc5",
+"title": "AI Platform Engineer",
+"company": "Supabase",
+"location": "Anywhere",
+"url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+"source": "Jobicy",
+"posted": "2026-12-16T02:56:11+00:00",
+"match": 55,
+"chance": 19,
+"matched": [
+"postgres",
+"agents"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Supabase+recruiter",
+"google": "https://www.google.com/search?q=%22Supabase%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
+},
 "f559f024cefee1b7": {
 "id": "f559f024cefee1b7",
 "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
@@ -603,7 +713,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "8764ad79f0e7e496": {
 "id": "8764ad79f0e7e496",
@@ -628,7 +738,30 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
+},
+"3c8f46a768f10233": {
+"id": "3c8f46a768f10233",
+"title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+"company": "FlexQ",
+"location": "Worldwide",
+"url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-16T01:14:04+00:00",
+"match": 55,
+"chance": 19,
+"matched": [
+"typescript"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=FlexQ+recruiter",
+"google": "https://www.google.com/search?q=%22FlexQ%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "843b8acbf547eb4b": {
 "id": "843b8acbf547eb4b",
@@ -652,7 +785,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "d5905f613baab152": {
 "id": "d5905f613baab152",
@@ -676,7 +809,30 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
+},
+"d329b309e35bfe79": {
+"id": "d329b309e35bfe79",
+"title": "Node.JS Developer",
+"company": "Overture Rede",
+"location": "India",
+"url": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-12T19:31:17+00:00",
+"match": 55,
+"chance": 28,
+"matched": [
+"node"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Overture+Rede+recruiter",
+"google": "https://www.google.com/search?q=%22Overture+Rede%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-16T06:42:50.590195+00:00",
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "45c0bf2f96235243": {
 "id": "45c0bf2f96235243",
@@ -795,7 +951,7 @@
 "google": "https://www.google.com/search?q=%22Wynploy%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "8e8cf8e138d85a9b": {
 "id": "8e8cf8e138d85a9b",
@@ -818,7 +974,7 @@
 "google": "https://www.google.com/search?q=%22Pontoonglobal%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 },
 "10eb9796c7af041e": {
 "id": "10eb9796c7af041e",
@@ -839,6 +995,6 @@
 "google": "https://www.google.com/search?q=%22Reddit%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-15T10:55:10.241467+00:00"
+"last_seen": "2026-12-16T06:42:50.590195+00:00"
 }
 }
