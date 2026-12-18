@@ -1,51 +1,13 @@
-Job digest: 6 new matches (16 Dec 2026 06:42 UTC)
-
-=== STRONG MATCH (70%+) ===
-
-1. Front End Engineer at Omnistrate
-   Match 87% [#########-] | Shortlist chance ~44%
-   Skills hit: react, javascript, next.js, redux, aws, html, css
-   Remote | India | Himalayas | 17h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Omnistrate+recruiter
-   https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api
-
-2. React Native Developer at Marktine Technology Solutions Pvt Ltd
-   Match 85% [########--] | Shortlist chance ~42%
-   Skills hit: react, typescript, javascript, react native, redux, html, css
-   Remote | India | Himalayas | 11h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Marktine+Technology+Solutions+Pvt+Ltd+recruiter
-   https://himalayas.app/companies/marktine-technology-solutions-pvt-ltd/jobs/react-native-developer?utm_source=api
-
-3. Node.js Developer at Quest Global Technologies
-   Match 79% [########--] | Shortlist chance ~40%
-   Skills hit: node, javascript, mongodb, html, css, git
-   Remote | India | Himalayas | 5d ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Quest+Global+Technologies+recruiter
-   https://himalayas.app/companies/quest-global-technologies/jobs/node-js-developer?utm_source=api
-
+Job digest: 1 new matches (18 Dec 2026 06:52 UTC)
 
 === GOOD MATCH (55-69%) ===
 
-4. AI Platform Engineer at Supabase
-   Match 55% [######----] | Shortlist chance ~19%
-   Skills hit: postgres, agents
-   Remote | Anywhere | Jobicy | 3h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Supabase+recruiter
-   https://jobicy.com/jobs/155385-ai-platform-engineer
-
-5. Node.JS Developer at Overture Rede
-   Match 55% [######----] | Shortlist chance ~28%
-   Skills hit: node
-   Remote | India | Himalayas | 3d ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Overture+Rede+recruiter
-   https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api
-
-6. Contract Full-Stack Engineer (Electron, TypeScript) at FlexQ
-   Match 55% [######----] | Shortlist chance ~19%
-   Skills hit: typescript
-   Remote | Worldwide | Himalayas | 5h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=FlexQ+recruiter
-   https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api
+1. AI Product Engineer at Finary
+   Match 68% [#######---] | Shortlist chance ~34%
+   Skills hit: typescript, llm, agents
+   Remote | Remote | Arbeitnow | 9h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Finary+recruiter
+   https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
