@@ -1,13 +1,23 @@
-Job digest: 1 new matches (18 Dec 2026 06:52 UTC)
+Job digest: 2 new matches (19 Dec 2026 06:37 UTC)
+
+=== STRONG MATCH (70%+) ===
+
+1. Software Engineer - Auth at Supabase
+   Match 78% [########--] | Shortlist chance ~27%
+   Skills hit: typescript, javascript, next.js, postgres, mysql, aws
+   Remote | Anywhere | Jobicy | 3h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Supabase+recruiter
+   https://jobicy.com/jobs/153449-software-engineer-auth
+
 
 === GOOD MATCH (55-69%) ===
 
-1. AI Product Engineer at Finary
-   Match 68% [#######---] | Shortlist chance ~34%
-   Skills hit: typescript, llm, agents
-   Remote | Remote | Arbeitnow | 9h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Finary+recruiter
-   https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443
+2. AI Engineer (LLM Applications) at Wansom AI
+   Match 55% [######----] | Shortlist chance ~19%
+   Skills hit: llm
+   Remote | Worldwide | Himalayas | 8h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Wansom+AI+recruiter
+   https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
