@@ -1,23 +1,37 @@
-Job digest: 2 new matches (19 Dec 2026 06:37 UTC)
+Job digest: 4 new matches (20 Dec 2026 06:45 UTC)
 
 === STRONG MATCH (70%+) ===
 
-1. Software Engineer - Auth at Supabase
-   Match 78% [########--] | Shortlist chance ~27%
-   Skills hit: typescript, javascript, next.js, postgres, mysql, aws
-   Remote | Anywhere | Jobicy | 3h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Supabase+recruiter
-   https://jobicy.com/jobs/153449-software-engineer-auth
+1. Fresher Back End Developer at Rezifi
+   Match 80% [########--] | Shortlist chance ~40%
+   Skills hit: node, typescript, postgres, sql, docker, redis
+   Remote | India | Himalayas | 7h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Rezifi+recruiter
+   https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api
+
+2. Frontend Developer at Ipsator
+   Match 73% [#######---] | Shortlist chance ~36%
+   Skills hit: react, javascript, html, css, git
+   Remote | India | Himalayas | 11h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Ipsator+recruiter
+   https://himalayas.app/companies/ipsator/jobs/frontend-developer?utm_source=api
 
 
-=== GOOD MATCH (55-69%) ===
+=== STRETCH (below 55%) ===
 
-2. AI Engineer (LLM Applications) at Wansom AI
-   Match 55% [######----] | Shortlist chance ~19%
-   Skills hit: llm
-   Remote | Worldwide | Himalayas | 8h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Wansom+AI+recruiter
-   https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api
+3. Full-Stack Engineer (Backend Leaning) - Payments Engineering at ElevenLabs
+   Match 52% [#####-----] | Shortlist chance ~30%
+   Skills hit: python, agents
+   Remote | Remote | Arbeitnow | 6h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=ElevenLabs+recruiter
+   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615
+
+4. Full-Stack Engineer (Backend Leaning) - Platform Engineering at ElevenLabs
+   Match 52% [#####-----] | Shortlist chance ~30%
+   Skills hit: python, agents
+   Remote | Remote | Arbeitnow | 6h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=ElevenLabs+recruiter
+   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
