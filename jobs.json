@@ -1,33 +1,4 @@
 {
-"cf412d40dbff26cf": {
-"id": "cf412d40dbff26cf",
-"title": "Web Developer - JavaScript/Node JS/React",
-"company": "Hemitz Media Pvt Ltd",
-"location": "India",
-"url": "https://himalayas.app/companies/hemitz-media-pvt-ltd/jobs/web-developer-javascript-node-js-react?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T16:56:07+00:00",
-"match": 100,
-"chance": 50,
-"matched": [
-"react",
-"node",
-"typescript",
-"javascript",
-"python",
-"express",
-"mysql"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hemitz+Media+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22Hemitz+Media+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
-},
 "c2685581a508cc0f": {
 "id": "c2685581a508cc0f",
 "title": "Front End Engineer",
@@ -55,7 +26,7 @@
 "google": "https://www.google.com/search?q=%22Omnistrate%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "513f4075e6b1330d": {
 "id": "513f4075e6b1330d",
@@ -83,35 +54,6 @@
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-17T18:32:20.772552+00:00"
 },
-"8684b735b5e702e4": {
-"id": "8684b735b5e702e4",
-"title": "MERN Stack Developer",
-"company": "PradeepIT Consulting Services Pvt Ltd",
-"location": "India",
-"url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/mern-stack-developer?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T17:12:21+00:00",
-"match": 85,
-"chance": 24,
-"matched": [
-"react",
-"node",
-"javascript",
-"python",
-"express",
-"mongodb",
-"postgresql"
-],
-"gap": "asks 6+ years of experience",
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=PradeepIT+Consulting+Services+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22PradeepIT+Consulting+Services+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
-},
 "c98cd820407ac86f": {
 "id": "c98cd820407ac86f",
 "title": "React Native Developer",
@@ -137,7 +79,7 @@
 "google": "https://www.google.com/search?q=%22Hivex%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "22cd282cda0cb2fb": {
 "id": "22cd282cda0cb2fb",
@@ -166,7 +108,7 @@
 "google": "https://www.google.com/search?q=%22Marktine+Technology+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "b2ffb11bc8c6767b": {
 "id": "b2ffb11bc8c6767b",
@@ -194,35 +136,6 @@
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-17T07:29:14.476035+00:00"
-},
-"5c80e23d288d47f5": {
-"id": "5c80e23d288d47f5",
-"title": "Binance Accelerator Program - Applied AI Application Engineer",
-"company": "Binance",
-"location": "APAC",
-"url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
-"source": "Jobicy",
-"posted": "2026-12-14T03:19:15+00:00",
-"match": 83,
-"chance": 33,
-"matched": [
-"python",
-"llm",
-"openai",
-"langchain",
-"agents",
-"automation",
-"git"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Binance+recruiter",
-"google": "https://www.google.com/search?q=%22Binance%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
 },
 "1e1f1b2029217ed3": {
 "id": "1e1f1b2029217ed3",
@@ -330,7 +243,7 @@
 "google": "https://www.google.com/search?q=%22Rezifi%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "42363634c3cdcfef": {
 "id": "42363634c3cdcfef",
@@ -359,6 +272,33 @@
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
 "last_seen": "2026-12-16T21:52:10.720452+00:00"
+},
+"8b1c9f95247e45b2": {
+"id": "8b1c9f95247e45b2",
+"title": "Node.js Developer",
+"company": "Rezifi",
+"location": "India",
+"url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-19T23:43:58+00:00",
+"match": 78,
+"chance": 39,
+"matched": [
+"node",
+"typescript",
+"postgres",
+"docker",
+"redis"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rezifi+recruiter",
+"google": "https://www.google.com/search?q=%22Rezifi%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-21T21:45:51.563143+00:00",
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "66e61b5a3e1d9498": {
 "id": "66e61b5a3e1d9498",
@@ -415,36 +355,7 @@
 "google": "https://www.google.com/search?q=%22Supabase%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-19T06:37:32.487947+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
-},
-"738827d64de62676": {
-"id": "738827d64de62676",
-"title": "UI React Developer",
-"company": "PradeepIT Consulting Services Pvt Ltd",
-"location": "India",
-"url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-react-developer?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T17:09:05+00:00",
-"match": 77,
-"chance": 38,
-"matched": [
-"react",
-"node",
-"typescript",
-"redux",
-"html",
-"css",
-"git"
-],
-"gap": "asks 5+ years of experience",
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=PradeepIT+Consulting+Services+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22PradeepIT+Consulting+Services+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "1c0204b21d4e7907": {
 "id": "1c0204b21d4e7907",
@@ -470,7 +381,7 @@
 "google": "https://www.google.com/search?q=%22Mercury%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "ea0002a30e1372f7": {
 "id": "ea0002a30e1372f7",
@@ -497,7 +408,7 @@
 "google": "https://www.google.com/search?q=%22Ipsator%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "750fc0dc87e8c410": {
 "id": "750fc0dc87e8c410",
@@ -523,7 +434,7 @@
 "google": "https://www.google.com/search?q=%22BigBinary%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "1c2431c67bf18a6e": {
 "id": "1c2431c67bf18a6e",
@@ -623,7 +534,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "609fdff2eb032ee1": {
 "id": "609fdff2eb032ee1",
@@ -648,7 +559,7 @@
 "google": "https://www.google.com/search?q=%22Mercury%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "b682bfe50076b0a5": {
 "id": "b682bfe50076b0a5",
@@ -723,57 +634,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
-},
-"503b9388135fade7": {
-"id": "503b9388135fade7",
-"title": "React JS (UI Developer) | Remote | 4 to 9 years (B2 or B1 level)",
-"company": "PradeepIT Consulting Services Pvt Ltd",
-"location": "India",
-"url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-js-ui-developer-remote-4-to-9-years-b2-or-b1-level?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T17:08:47+00:00",
-"match": 57,
-"chance": 28,
-"matched": [
-"react",
-"html",
-"css"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=PradeepIT+Consulting+Services+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22PradeepIT+Consulting+Services+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
-},
-"5aeb7b1639053607": {
-"id": "5aeb7b1639053607",
-"title": "React Developer",
-"company": "PradeepIT Consulting Services Pvt Ltd",
-"location": "India",
-"url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T17:08:55+00:00",
-"match": 56,
-"chance": 16,
-"matched": [
-"react",
-"javascript",
-"redux"
-],
-"gap": "asks 6+ years of experience",
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=PradeepIT+Consulting+Services+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22PradeepIT+Consulting+Services+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "2a60b8bb95045b83": {
 "id": "2a60b8bb95045b83",
@@ -796,7 +657,7 @@
 "google": "https://www.google.com/search?q=%22Wansom+AI%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-19T06:37:32.487947+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "2a8748c6bf116fc5": {
 "id": "2a8748c6bf116fc5",
@@ -892,7 +753,7 @@
 "google": "https://www.google.com/search?q=%22FlexQ%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "843b8acbf547eb4b": {
 "id": "843b8acbf547eb4b",
@@ -916,7 +777,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "d5905f613baab152": {
 "id": "d5905f613baab152",
@@ -940,7 +801,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "d329b309e35bfe79": {
 "id": "d329b309e35bfe79",
@@ -963,7 +824,7 @@
 "google": "https://www.google.com/search?q=%22Overture+Rede%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "45c0bf2f96235243": {
 "id": "45c0bf2f96235243",
@@ -987,29 +848,6 @@
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-15T10:55:10.241467+00:00"
-},
-"b276fe43a19e3140": {
-"id": "b276fe43a19e3140",
-"title": "Backend Engineer - AI Coding Agent",
-"company": "Mercor",
-"location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-"url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-12-01T01:28:01+00:00",
-"match": 54,
-"chance": 27,
-"matched": [
-"agents"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mercor+recruiter",
-"google": "https://www.google.com/search?q=%22Mercor%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
 },
 "e632a3db2457f384": {
 "id": "e632a3db2457f384",
@@ -1082,30 +920,6 @@
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
 "last_seen": "2026-12-20T17:52:19.860433+00:00"
 },
-"29d58a9e47af1eb3": {
-"id": "29d58a9e47af1eb3",
-"title": "React Native Developer",
-"company": "PradeepIT Consulting Services Pvt Ltd",
-"location": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Antarctica, Armenia, Australia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Bouvet Island, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Central African Republic, Chad, China, Christmas Island, Cocos (Keeling) Islands, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Cura\u00e7ao, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guam, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Qatar, Romania, Russian Federation, Rwanda, R\u00e9union, Saint Barth\u00e9lemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uzbekistan, Vanuatu, Vietnam, Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, \u00c5land Islands",
-"url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-native-developer?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-30T17:08:54+00:00",
-"match": 50,
-"chance": 14,
-"matched": [
-"react",
-"react native"
-],
-"gap": "asks 6+ years of experience",
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=PradeepIT+Consulting+Services+Pvt+Ltd+recruiter",
-"google": "https://www.google.com/search?q=%22PradeepIT+Consulting+Services+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-14T12:29:31.798462+00:00"
-},
 "6e7fe8760765bcd6": {
 "id": "6e7fe8760765bcd6",
 "title": "Python Developer",
@@ -1130,7 +944,7 @@
 "google": "https://www.google.com/search?q=%22Wynploy%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-21T07:31:16.027828+00:00"
+"last_seen": "2026-12-21T21:45:51.563143+00:00"
 },
 "8e8cf8e138d85a9b": {
 "id": "8e8cf8e138d85a9b",

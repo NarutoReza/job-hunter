@@ -1,37 +1,13 @@
-Job digest: 4 new matches (20 Dec 2026 06:45 UTC)
+Job digest: 1 new matches (21 Dec 2026 21:45 UTC)
 
 === STRONG MATCH (70%+) ===
 
-1. Fresher Back End Developer at Rezifi
-   Match 80% [########--] | Shortlist chance ~40%
-   Skills hit: node, typescript, postgres, sql, docker, redis
-   Remote | India | Himalayas | 7h ago
+1. Node.js Developer at Rezifi
+   Match 78% [########--] | Shortlist chance ~39%
+   Skills hit: node, typescript, postgres, docker, redis
+   Remote | India | Himalayas | 46h ago
    Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Rezifi+recruiter
-   https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api
-
-2. Frontend Developer at Ipsator
-   Match 73% [#######---] | Shortlist chance ~36%
-   Skills hit: react, javascript, html, css, git
-   Remote | India | Himalayas | 11h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Ipsator+recruiter
-   https://himalayas.app/companies/ipsator/jobs/frontend-developer?utm_source=api
-
-
-=== STRETCH (below 55%) ===
-
-3. Full-Stack Engineer (Backend Leaning) - Payments Engineering at ElevenLabs
-   Match 52% [#####-----] | Shortlist chance ~30%
-   Skills hit: python, agents
-   Remote | Remote | Arbeitnow | 6h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=ElevenLabs+recruiter
-   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615
-
-4. Full-Stack Engineer (Backend Leaning) - Platform Engineering at ElevenLabs
-   Match 52% [#####-----] | Shortlist chance ~30%
-   Skills hit: python, agents
-   Remote | Remote | Arbeitnow | 6h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=ElevenLabs+recruiter
-   https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255
+   https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
