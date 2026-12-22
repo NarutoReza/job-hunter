@@ -1,13 +1,20 @@
-Job digest: 1 new matches (21 Dec 2026 21:45 UTC)
+Job digest: 2 new matches (22 Dec 2026 07:42 UTC)
 
-=== STRONG MATCH (70%+) ===
+=== STRETCH (below 55%) ===
 
-1. Node.js Developer at Rezifi
-   Match 78% [########--] | Shortlist chance ~39%
-   Skills hit: node, typescript, postgres, docker, redis
-   Remote | India | Himalayas | 46h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Rezifi+recruiter
-   https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api
+1. Software Engineer - Secure Container Images at Canonical
+   Match 51% [#####-----] | Shortlist chance ~18%
+   Skills hit: python, automation, docker
+   Remote | Anywhere | Jobicy | 5h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter
+   https://jobicy.com/jobs/150994-software-engineer-secure-container-images
+
+2. Distributed Systems Testing Software Engineer, Python / Go at Canonical
+   Match 51% [#####-----] | Shortlist chance ~18%
+   Skills hit: python, automation, aws
+   Remote | Anywhere | Jobicy | 5h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter
+   https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
