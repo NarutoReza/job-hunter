@@ -1,20 +1,12 @@
-Job digest: 2 new matches (22 Dec 2026 07:42 UTC)
+Job digest: 1 new matches (24 Dec 2026 07:36 UTC)
 
 === STRETCH (below 55%) ===
 
-1. Software Engineer - Secure Container Images at Canonical
-   Match 51% [#####-----] | Shortlist chance ~18%
-   Skills hit: python, automation, docker
-   Remote | Anywhere | Jobicy | 5h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter
-   https://jobicy.com/jobs/150994-software-engineer-secure-container-images
-
-2. Distributed Systems Testing Software Engineer, Python / Go at Canonical
-   Match 51% [#####-----] | Shortlist chance ~18%
-   Skills hit: python, automation, aws
-   Remote | Anywhere | Jobicy | 5h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter
-   https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go
+1. Backend Software Engineer - AI Finance Agent at Bjak
+   Match 50% [#####-----] | Shortlist chance ~25%
+   Remote | India | Himalayas | 12d ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Bjak+recruiter
+   https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-630278728?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
