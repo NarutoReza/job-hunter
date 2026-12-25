@@ -26,7 +26,7 @@
 "google": "https://www.google.com/search?q=%22Omnistrate%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "c98cd820407ac86f": {
 "id": "c98cd820407ac86f",
@@ -53,7 +53,7 @@
 "google": "https://www.google.com/search?q=%22Hivex%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "22cd282cda0cb2fb": {
 "id": "22cd282cda0cb2fb",
@@ -82,7 +82,34 @@
 "google": "https://www.google.com/search?q=%22Marktine+Technology+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
+},
+"3c93810d3211e9ee": {
+"id": "3c93810d3211e9ee",
+"title": "React JS Developer",
+"company": "Rajyug IT Solutions Pvt Ltd",
+"location": "India",
+"url": "https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-24T19:33:08+00:00",
+"match": 83,
+"chance": 42,
+"matched": [
+"react",
+"node",
+"react native",
+"redux",
+"aws"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rajyug+IT+Solutions+Pvt+Ltd+recruiter",
+"google": "https://www.google.com/search?q=%22Rajyug+IT+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-25T07:50:05.908722+00:00",
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "1e1f1b2029217ed3": {
 "id": "1e1f1b2029217ed3",
@@ -136,7 +163,7 @@
 "google": "https://www.google.com/search?q=%22micro1%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "a9339cb4fd010915": {
 "id": "a9339cb4fd010915",
@@ -164,7 +191,7 @@
 "google": "https://www.google.com/search?q=%22Rezifi%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "8b1c9f95247e45b2": {
 "id": "8b1c9f95247e45b2",
@@ -248,7 +275,34 @@
 "google": "https://www.google.com/search?q=%22Supabase%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-19T06:37:32.487947+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
+},
+"16a24b4e87349cf0": {
+"id": "16a24b4e87349cf0",
+"title": "SDE-III Frontend, Mobile",
+"company": "Captain Fresh",
+"location": "India",
+"url": "https://himalayas.app/companies/captain-fresh/jobs/sde-iii-frontend-mobile?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-24T19:33:01+00:00",
+"match": 75,
+"chance": 38,
+"matched": [
+"react",
+"javascript",
+"react native",
+"automation",
+"graphql"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Captain+Fresh+recruiter",
+"google": "https://www.google.com/search?q=%22Captain+Fresh%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-25T07:50:05.908722+00:00",
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "1c0204b21d4e7907": {
 "id": "1c0204b21d4e7907",
@@ -301,7 +355,7 @@
 "google": "https://www.google.com/search?q=%22Ipsator%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "750fc0dc87e8c410": {
 "id": "750fc0dc87e8c410",
@@ -329,31 +383,6 @@
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
 "last_seen": "2026-12-24T19:37:13.464813+00:00"
 },
-"c0b95be971696f02": {
-"id": "c0b95be971696f02",
-"title": "AI Product Engineer",
-"company": "Finary",
-"location": "Remote",
-"url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
-"source": "Arbeitnow",
-"posted": "2026-12-17T21:40:22+00:00",
-"match": 68,
-"chance": 34,
-"matched": [
-"typescript",
-"llm",
-"agents"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Finary+recruiter",
-"google": "https://www.google.com/search?q=%22Finary%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-18T06:52:58.850729+00:00",
-"last_seen": "2026-12-18T06:52:58.850729+00:00"
-},
 "69dfe2498af5f8e2": {
 "id": "69dfe2498af5f8e2",
 "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
@@ -376,7 +405,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "609fdff2eb032ee1": {
 "id": "609fdff2eb032ee1",
@@ -425,7 +454,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "2a60b8bb95045b83": {
 "id": "2a60b8bb95045b83",
@@ -448,7 +477,7 @@
 "google": "https://www.google.com/search?q=%22Wansom+AI%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-19T06:37:32.487947+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "f559f024cefee1b7": {
 "id": "f559f024cefee1b7",
@@ -520,7 +549,7 @@
 "google": "https://www.google.com/search?q=%22FlexQ%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "843b8acbf547eb4b": {
 "id": "843b8acbf547eb4b",
@@ -544,7 +573,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "d5905f613baab152": {
 "id": "d5905f613baab152",
@@ -568,7 +597,7 @@
 "google": "https://www.google.com/search?q=%22GitLab%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "d329b309e35bfe79": {
 "id": "d329b309e35bfe79",
@@ -710,7 +739,7 @@
 "google": "https://www.google.com/search?q=%22Bjak%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-24T07:36:59.115832+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "6e7fe8760765bcd6": {
 "id": "6e7fe8760765bcd6",
@@ -736,7 +765,7 @@
 "google": "https://www.google.com/search?q=%22Wynploy%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-24T19:37:13.464813+00:00"
+"last_seen": "2026-12-25T07:50:05.908722+00:00"
 },
 "8e8cf8e138d85a9b": {
 "id": "8e8cf8e138d85a9b",
