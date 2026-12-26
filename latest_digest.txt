@@ -1,20 +1,13 @@
-Job digest: 2 new matches (25 Dec 2026 07:50 UTC)
+Job digest: 1 new matches (26 Dec 2026 07:30 UTC)
 
-=== STRONG MATCH (70%+) ===
+=== GOOD MATCH (55-69%) ===
 
-1. React JS Developer at Rajyug IT Solutions Pvt Ltd
-   Match 83% [########--] | Shortlist chance ~42%
-   Skills hit: react, node, react native, redux, aws
-   Remote | India | Himalayas | 12h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Rajyug+IT+Solutions+Pvt+Ltd+recruiter
-   https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer?utm_source=api
-
-2. SDE-III Frontend, Mobile at Captain Fresh
-   Match 75% [########--] | Shortlist chance ~38%
-   Skills hit: react, javascript, react native, automation, graphql
-   Remote | India | Himalayas | 12h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Captain+Fresh+recruiter
-   https://himalayas.app/companies/captain-fresh/jobs/sde-iii-frontend-mobile?utm_source=api
+1. Software Developer (Node.js) at Coditation Systems
+   Match 55% [######----] | Shortlist chance ~28%
+   Skills hit: node
+   Remote | India | Himalayas | 11h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Coditation+Systems+recruiter
+   https://himalayas.app/companies/coditation-systems/jobs/software-developer-node-js?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
