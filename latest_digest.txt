@@ -1,13 +1,23 @@
-Job digest: 1 new matches (26 Dec 2026 07:30 UTC)
+Job digest: 2 new matches (27 Dec 2026 07:29 UTC)
 
-=== GOOD MATCH (55-69%) ===
+=== STRONG MATCH (70%+) ===
 
-1. Software Developer (Node.js) at Coditation Systems
-   Match 55% [######----] | Shortlist chance ~28%
-   Skills hit: node
-   Remote | India | Himalayas | 11h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Coditation+Systems+recruiter
-   https://himalayas.app/companies/coditation-systems/jobs/software-developer-node-js?utm_source=api
+1. Full Stack Software Engineer at SkyCell AG
+   Match 86% [#########-] | Shortlist chance ~43%
+   Skills hit: react, typescript, postgres, postgresql, sql, llm, docker
+   Remote | Remote | RemoteOK | 31h ago
+   Recruiter email: talent@skycell.ch
+   https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530
+
+
+=== STRETCH (below 55%) ===
+
+2. Software Engineer, Operations Research at Circuithub
+   Match 50% [#####-----] | Shortlist chance ~25%
+   Skills hit: python, postgresql, sql, agents
+   Remote | Remote | Arbeitnow | 9h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Circuithub+recruiter
+   https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
