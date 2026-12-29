@@ -57,7 +57,7 @@
 "google": "https://www.google.com/search?q=%22SkyCell+AG%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-27T07:29:04.708624+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "c98cd820407ac86f": {
 "id": "c98cd820407ac86f",
@@ -140,7 +140,7 @@
 "google": "https://www.google.com/search?q=%22Rajyug+IT+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-25T07:50:05.908722+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "18223bdd3f57b492": {
 "id": "18223bdd3f57b492",
@@ -171,12 +171,12 @@
 },
 "a9339cb4fd010915": {
 "id": "a9339cb4fd010915",
-"title": "Fresher Back End Developer",
+"title": "Backend Developer Fresher",
 "company": "Rezifi",
 "location": "India",
 "url": "https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api",
 "source": "Himalayas",
-"posted": "2026-12-19T23:43:57+00:00",
+"posted": "2026-12-29T10:23:13+00:00",
 "match": 80,
 "chance": 40,
 "matched": [
@@ -195,7 +195,7 @@
 "google": "https://www.google.com/search?q=%22Rezifi%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "3d23abdd42c4cdcf": {
 "id": "3d23abdd42c4cdcf",
@@ -222,7 +222,7 @@
 "google": "https://www.google.com/search?q=%22Yestonite+LTD%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-29T08:34:43.391990+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "2f848914d1fab2c7": {
 "id": "2f848914d1fab2c7",
@@ -277,7 +277,7 @@
 "google": "https://www.google.com/search?q=%22Captain+Fresh%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-25T07:50:05.908722+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "7478ac70289c839f": {
 "id": "7478ac70289c839f",
@@ -304,33 +304,7 @@
 "google": "https://www.google.com/search?q=%22Yestonite+LTD%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-29T08:34:43.391990+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
-},
-"1c0204b21d4e7907": {
-"id": "1c0204b21d4e7907",
-"title": "Software Engineer - AI Experiences",
-"company": "Mercury",
-"location": "Anywhere in the World",
-"url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-"source": "WeWorkRemotely",
-"posted": "2026-12-09T06:02:04+00:00",
-"match": 74,
-"chance": 30,
-"matched": [
-"react",
-"typescript",
-"redux",
-"llm"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mercury+recruiter",
-"google": "https://www.google.com/search?q=%22Mercury%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-14T11:49:49.518229+00:00",
-"last_seen": "2026-12-22T19:58:10.628750+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "ea0002a30e1372f7": {
 "id": "ea0002a30e1372f7",
@@ -357,7 +331,7 @@
 "google": "https://www.google.com/search?q=%22Ipsator%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "750fc0dc87e8c410": {
 "id": "750fc0dc87e8c410",
@@ -502,7 +476,7 @@
 "google": "https://www.google.com/search?q=%22FlexQ%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-16T06:42:50.590195+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "843b8acbf547eb4b": {
 "id": "843b8acbf547eb4b",
@@ -596,57 +570,7 @@
 "google": "https://www.google.com/search?q=%22Coditation+Systems%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-26T07:30:00.789713+00:00",
-"last_seen": "2026-12-29T08:34:43.391990+00:00"
-},
-"3abd74e7db23c262": {
-"id": "3abd74e7db23c262",
-"title": "Distributed Systems Testing Software Engineer, Python / Go",
-"company": "Canonical",
-"location": "Anywhere",
-"url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-"source": "Jobicy",
-"posted": "2026-12-22T02:36:07+00:00",
-"match": 51,
-"chance": 18,
-"matched": [
-"python",
-"automation",
-"aws"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter",
-"google": "https://www.google.com/search?q=%22Canonical%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-22T07:42:19.441724+00:00",
-"last_seen": "2026-12-22T19:58:10.628750+00:00"
-},
-"7619f2f1cfb67ae2": {
-"id": "7619f2f1cfb67ae2",
-"title": "Software Engineer - Secure Container Images",
-"company": "Canonical",
-"location": "Anywhere",
-"url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-"source": "Jobicy",
-"posted": "2026-12-22T02:36:45+00:00",
-"match": 51,
-"chance": 18,
-"matched": [
-"python",
-"automation",
-"docker"
-],
-"gap": null,
-"mode": "remote",
-"emails": [],
-"contact": {
-"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Canonical+recruiter",
-"google": "https://www.google.com/search?q=%22Canonical%22+recruiter+OR+%22talent+acquisition%22+email+India"
-},
-"first_seen": "2026-12-22T07:42:19.441724+00:00",
-"last_seen": "2026-12-22T19:58:10.628750+00:00"
+"last_seen": "2026-12-29T20:54:17.248420+00:00"
 },
 "b7bd6b759b2f7da2": {
 "id": "b7bd6b759b2f7da2",
