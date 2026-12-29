@@ -1,23 +1,20 @@
-Job digest: 2 new matches (27 Dec 2026 07:29 UTC)
+Job digest: 2 new matches (29 Dec 2026 08:34 UTC)
 
 === STRONG MATCH (70%+) ===
 
-1. Full Stack Software Engineer at SkyCell AG
-   Match 86% [#########-] | Shortlist chance ~43%
-   Skills hit: react, typescript, postgres, postgresql, sql, llm, docker
-   Remote | Remote | RemoteOK | 31h ago
-   Recruiter email: talent@skycell.ch
-   https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530
+1. Backend Developer at Yestonite LTD
+   Match 78% [########--] | Shortlist chance ~27%
+   Skills hit: node, typescript, postgresql, docker, aws
+   Remote | Worldwide | Himalayas | 9h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Yestonite+LTD+recruiter
+   https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api
 
-
-=== STRETCH (below 55%) ===
-
-2. Software Engineer, Operations Research at Circuithub
-   Match 50% [#####-----] | Shortlist chance ~25%
-   Skills hit: python, postgresql, sql, agents
-   Remote | Remote | Arbeitnow | 9h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Circuithub+recruiter
-   https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898
+2. Frontend Developer at Yestonite LTD
+   Match 74% [#######---] | Shortlist chance ~26%
+   Skills hit: react, typescript, next.js, css, tailwind
+   Remote | Worldwide | Himalayas | 9h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Yestonite+LTD+recruiter
+   https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
