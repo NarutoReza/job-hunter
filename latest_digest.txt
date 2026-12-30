@@ -1,20 +1,14 @@
-Job digest: 2 new matches (29 Dec 2026 08:34 UTC)
+Job digest: 1 new matches (30 Dec 2026 08:08 UTC)
 
-=== STRONG MATCH (70%+) ===
+=== GOOD MATCH (55-69%) ===
 
-1. Backend Developer at Yestonite LTD
-   Match 78% [########--] | Shortlist chance ~27%
-   Skills hit: node, typescript, postgresql, docker, aws
-   Remote | Worldwide | Himalayas | 9h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Yestonite+LTD+recruiter
-   https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api
-
-2. Frontend Developer at Yestonite LTD
-   Match 74% [#######---] | Shortlist chance ~26%
-   Skills hit: react, typescript, next.js, css, tailwind
-   Remote | Worldwide | Himalayas | 9h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Yestonite+LTD+recruiter
-   https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api
+1. Full Stack Product Engineer (100% Remote India) at InnoCraft
+   Match 60% [######----] | Shortlist chance ~30%
+   Skills hit: typescript, javascript, mysql
+   Watch out: asks 5+ years of experience
+   Remote | India | Himalayas | 12h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=InnoCraft+recruiter
+   https://himalayas.app/companies/innocraft/jobs/full-stack-product-engineer-100-remote-india?utm_source=api
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
