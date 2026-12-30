@@ -1,4 +1,33 @@
 {
+"3a2d7a73d6ef49f9": {
+"id": "3a2d7a73d6ef49f9",
+"title": "Founding Software Engineer",
+"company": "Neuroscale AI",
+"location": "Remote",
+"url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+"source": "RemoteOK",
+"posted": "2026-12-29T16:01:06+00:00",
+"match": 90,
+"chance": 52,
+"matched": [
+"react",
+"typescript",
+"javascript",
+"next.js",
+"postgres",
+"llm",
+"agents"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Neuroscale+AI+recruiter",
+"google": "https://www.google.com/search?q=%22Neuroscale+AI%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-30T23:45:43.325270+00:00",
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
+},
 "c2685581a508cc0f": {
 "id": "c2685581a508cc0f",
 "title": "Front End Engineer",
@@ -57,7 +86,7 @@
 "google": "https://www.google.com/search?q=%22SkyCell+AG%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-27T07:29:04.708624+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "c98cd820407ac86f": {
 "id": "c98cd820407ac86f",
@@ -140,7 +169,7 @@
 "google": "https://www.google.com/search?q=%22Rajyug+IT+Solutions+Pvt+Ltd%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-25T07:50:05.908722+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "18223bdd3f57b492": {
 "id": "18223bdd3f57b492",
@@ -195,7 +224,36 @@
 "google": "https://www.google.com/search?q=%22Rezifi%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
+},
+"f2210f0803e07c71": {
+"id": "f2210f0803e07c71",
+"title": "Software Engineer II, Risk Engineering",
+"company": "Flex",
+"location": "Anywhere",
+"url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+"source": "Jobicy",
+"posted": "2026-12-30T11:17:10+00:00",
+"match": 79,
+"chance": 28,
+"matched": [
+"react",
+"typescript",
+"react native",
+"redux",
+"automation",
+"aws",
+"git"
+],
+"gap": null,
+"mode": "remote",
+"emails": [],
+"contact": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Flex+recruiter",
+"google": "https://www.google.com/search?q=%22Flex%22+recruiter+OR+%22talent+acquisition%22+email+India"
+},
+"first_seen": "2026-12-30T23:45:43.325270+00:00",
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "3d23abdd42c4cdcf": {
 "id": "3d23abdd42c4cdcf",
@@ -222,7 +280,7 @@
 "google": "https://www.google.com/search?q=%22Yestonite+LTD%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-29T08:34:43.391990+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "2f848914d1fab2c7": {
 "id": "2f848914d1fab2c7",
@@ -277,7 +335,7 @@
 "google": "https://www.google.com/search?q=%22Captain+Fresh%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-25T07:50:05.908722+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "7478ac70289c839f": {
 "id": "7478ac70289c839f",
@@ -304,7 +362,7 @@
 "google": "https://www.google.com/search?q=%22Yestonite+LTD%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-29T08:34:43.391990+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "ea0002a30e1372f7": {
 "id": "ea0002a30e1372f7",
@@ -331,7 +389,7 @@
 "google": "https://www.google.com/search?q=%22Ipsator%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-20T06:45:36.636790+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "750fc0dc87e8c410": {
 "id": "750fc0dc87e8c410",
@@ -406,7 +464,7 @@
 "google": "https://www.google.com/search?q=%22InnoCraft%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-30T08:08:34.846681+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "ec87df88404389f8": {
 "id": "ec87df88404389f8",
@@ -570,7 +628,7 @@
 "google": "https://www.google.com/search?q=%22Coditation+Systems%22+recruiter+OR+%22talent+acquisition%22+email+India"
 },
 "first_seen": "2026-12-26T07:30:00.789713+00:00",
-"last_seen": "2026-12-30T08:08:34.846681+00:00"
+"last_seen": "2026-12-30T23:45:43.325270+00:00"
 },
 "b7bd6b759b2f7da2": {
 "id": "b7bd6b759b2f7da2",

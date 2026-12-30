@@ -1,14 +1,20 @@
-Job digest: 1 new matches (30 Dec 2026 08:08 UTC)
+Job digest: 2 new matches (30 Dec 2026 23:45 UTC)
 
-=== GOOD MATCH (55-69%) ===
+=== STRONG MATCH (70%+) ===
 
-1. Full Stack Product Engineer (100% Remote India) at InnoCraft
-   Match 60% [######----] | Shortlist chance ~30%
-   Skills hit: typescript, javascript, mysql
-   Watch out: asks 5+ years of experience
-   Remote | India | Himalayas | 12h ago
-   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=InnoCraft+recruiter
-   https://himalayas.app/companies/innocraft/jobs/full-stack-product-engineer-100-remote-india?utm_source=api
+1. Founding Software Engineer at Neuroscale AI
+   Match 90% [#########-] | Shortlist chance ~52%
+   Skills hit: react, typescript, javascript, next.js, postgres, llm, agents
+   Remote | Remote | RemoteOK | 31h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Neuroscale+AI+recruiter
+   https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578
+
+2. Software Engineer II, Risk Engineering at Flex
+   Match 79% [########--] | Shortlist chance ~28%
+   Skills hit: react, typescript, react native, redux, automation, aws, git
+   Remote | Anywhere | Jobicy | 12h ago
+   Find recruiter: https://www.linkedin.com/search/results/people/?keywords=Flex+recruiter
+   https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering
 
 Match % = skills 50 + role fit 20 + location 15 + experience fit 15.
 Chance is a rough heuristic of getting shortlisted, not a real probability.
